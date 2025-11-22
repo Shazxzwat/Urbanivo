@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopX – Ecommerce</title>
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- OVERLAY -->
+    <div id="overlay" class="overlay" onclick="closeSidebar()"></div>
+
+    <!-- SIDEBAR -->
+    <aside id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-logo">ShopX</div>
+            <button class="close-btn" onclick="closeSidebar()">×</button>
+        </div>
+
+        <a href="clothing.html">Clothing</a>
+        <a href="traditional.html">Traditional Wear</a>
+        <a href="baby.html">Baby Items</a>
+        <a href="toys.html">Toys</a>
+        <a href="electronics.html">Electronics</a>
+        <a href="homedecor.html">Home Decor</a>
+        <a href="beauty.html">Beauty</a>
+        <a href="sports.html">Sports</a>
+    </aside>
+
+    <!-- CONTENT WRAPPER -->
+    <div id="main" class="main-content">
+
+        <!-- NAVBAR -->
+        <!-- NAVBAR -->
+        <header class="navbar">
+            <span class="menu-icon" onclick="openSidebar()">☰</span>
+
+            <div class="logo">Urbanivo</div>
+
+            <div class="search-wrapper">
+                <input type="text" placeholder="Search products..." class="search-box small-search"
+                    oninput="showSuggestions(this.value)" onkeydown="if(event.key==='Enter'){searchWebsite();}">
+                <div id="suggestions" class="suggestions-box"></div>
+            </div>
+
+            <button class="search-btn" onclick="searchWebsite()">Search</button>
+
+            <div class="nav-right">
+                <a href="profile.html" class="nav-btn">Profile</a>
+                <a href="language.html" class="nav-btn">Language</a>
+                <a href="location.html" class="nav-btn">Location</a>
+                <a href="about.html" class="nav-btn">About Us</a>
+            </div>
+        </header>
+
+        <!-- HERO BANNER OUTSIDE NAVBAR (CORRECT PLACE) -->
+        <section class="hero">
+            <h1>Welcome to Urbanivo</h1>
+            <p>Find Today’s Best Deals & Exclusive Offers</p>
+        </section>
+
+
+
+
+        <!-- SLIDING SALE BANNER (CAROUSEL) -->
+        <section class="carousel-section">
+
+            <div class="carousel-container">
+                <button class="carousel-btn left" onclick="prevSlide()">‹</button>
+
+                <div class="carousel">
+                    <img src="banner1.jpg" class="slide">
+                    <img src="banner2.jpg" class="slide">
+                    <img src="banner4.jpg" class="slide">
+                </div>
+
+                <button class="carousel-btn right" onclick="nextSlide()">›</button>
+            </div>
+
+        </section>
+
+        <!-- CATEGORY SECTION (PORTRAIT) -->
+        <section id="categories" class="category-section">
+            <h2 class="section-title">Shop by Category</h2>
+
+            <div class="category-grid">
+
+                <a href="clothing.html" class="category-link">
+                    <div class="category-card">
+                        <div class="category-img">
+                            <img src="clothingcategory.webp">
+                        </div>
+                        <p>Clothing</p>
+                    </div>
+                </a>
+
+                <a href="traditional.html" class="category-link">
+                    <div class="category-card">
+                        <div class="category-img">
+                            <img src="Traditionalwearcategory.webp">
+                        </div>
+                        <p>Traditional Wear</p>
+                    </div>
+                </a>
+
+                <a href="baby.html" class="category-link">
+                    <div class="category-card">
+                        <div class="category-img">
+                            <img src="babycatgeory.webp">
+                        </div>
+                        <p>Baby Items</p>
+                    </div>
+                </a>
+
+                <a href="toys.html" class="category-link">
+                    <div class="category-card">
+                        <div class="category-img">
+                            <img src="toyscategory.webp">
+                        </div>
+                        <p>Toys</p>
+                    </div>
+                </a>
+
+                <a href="electronics.html" class="category-link">
+                    <div class="category-card">
+                        <div class="category-img">
+                            <img src="electronicategory.webp">
+                        </div>
+                        <p>Electronics</p>
+                    </div>
+                </a>
+
+                <a href="homedecor.html" class="category-link">
+                    <div class="category-card">
+                        <div class="category-img">
+                            <img src="homedecor.webp">
+                        </div>
+                        <p>Home Decor</p>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- PRODUCTS LINE 1 -->
+        <section id="top-picks" class="product-section">
+            <h2 class="section-title">Top Picks for You</h2>
+
+            <div class="product-grid">
+                <!-- 3 Sample products, you can add more -->
+                <a href="#" class="product-link">
+                    <div class="product-card">
+                        <div class="img-box"><img src="productA.webp"></div>
+                        <h3>48 Laws of power book</h3>
+                        <p class="price">₹899</p>
+                    </div>
+                </a>
+                <a href="#" class="product-link">
+                    <div class="product-card">
+                        <div class="img-box"><img src="productB.webp"></div>
+                        <h3>Bose Speaker</h3>
+                        <p class="price">₹1199</p>
+                    </div>
+                </a>
+                <a href="#" class="product-link">
+                    <div class="product-card">
+                        <div class="img-box"><img src="productc.webp"></div>
+                        <h3>Timex Watch</h3>
+                        <p class="price">₹699</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+
+        <!-- TRENDING SECTION (new background) -->
+        <section id="trending" class="trending-section">
+            <h2 class="section-title">Trending Now</h2>
+
+            <div class="product-grid">
+                <a href="#" class="product-link">
+                    <div class="product-card">
+                        <div class="img-box"><img src="trendingA.webp"></div>
+                        <h3>Spiderman Action Figure</h3>
+                        <p class="price">₹1299</p>
+                    </div>
+                </a>
+                <a href="#" class="product-link">
+                    <div class="product-card">
+                        <div class="img-box"><img src="trendingB.webp"></div>
+                        <h3>Dell F14 laptop</h3>
+                        <p class="price">₹999</p>
+                    </div>
+                </a>
+                <a href="#" class="product-link">
+                    <div class="product-card">
+                        <div class="img-box"><img src="trendingC.webp"></div>
+                        <h3>Labubu</h3>
+                        <p class="price">₹1499</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+
+        <!-- PRODUCTS LINE 2 -->
+        <section id="top-picks" class="product-section">
+            <h2 class="section-title">Recommended for You</h2>
+
+            <div class="product-grid">
+                <a href="#" class="product-link">
+                    <div class="product-card">
+                        <div class="img-box"><img src="foryouA.webp"></div>
+                        <h3>Brain (you need one)</h3>
+                        <p class="price">₹899</p>
+                    </div>
+                </a>
+                <a href="#" class="product-link">
+                    <div class="product-card">
+                        <div class="img-box"><img src="foryouB.webp
+                            "></div>
+                        <h3>Girlfriend(Dont try, unfortunately I am just front end)</h3>
+                        <p class="price">Out of your league</p>
+                    </div>
+                </a>
+                <a href="#" class="product-link">
+                    <div class="product-card">
+                        <div class="img-box"><img src="foryouC.webp"></div>
+                        <h3>Job (get a real job bro)</h3>
+                        <p class="price">₹699</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+
+        <!-- BEST SELLER BOOKS -->
+        <section id="books" class="books-section">
+
+            <h2 class="section-title">Best Seller Books</h2>
+
+            <div class="product-grid">
+                <a href="#" class="product-link">
+                    <div class="product-card">
+                        <div class="img-box"><img src="bookA.webp"></div>
+                        <h3>The subtle art of not giving a f*ck</h3>
+                        <p class="price">₹399</p>
+                    </div>
+                </a>
+                <a href="#" class="product-link">
+                    <div class="product-card">
+                        <div class="img-box"><img src="bookB.webp"></div>
+                        <h3>Surrounded by idiots</h3>
+                        <p class="price">₹499</p>
+                    </div>
+                </a>
+                <a href="#" class="product-link">
+                    <div class="product-card">
+                        <div class="img-box"><img src="bookC1.webp"></div>
+                        <h3>Attract women 
+                        (you need it believe me)</h3>
+                        <p class="price">₹299</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+
+        <!-- PRODUCTS LINE 3 -->
+        <section id="more-products" class="product-section">
+            <h2 class="section-title">More Products</h2>
+
+            <div class="product-grid">
+                <a href="#" class="product-link">
+                    <div class="product-card">
+                        <div class="img-box"><img src="MoreA1.webp"></div>
+                        <h3>Gym equipmetn(for your thick thighs)</h3>
+                        <p class="price">₹899</p>
+                    </div>
+                </a>
+                <a href="#" class="product-link">
+                    <div class="product-card">
+                        <div class="img-box"><img src="moreB.webp"></div>
+                        <h3>Suit(atleast it will get you some)</h3>
+                        <p class="price">₹1299</p>
+                    </div>
+                </a>
+                <a href="#" class="product-link">
+                    <div class="product-card">
+                        <div class="img-box"><img src="moreC.webp"></div>
+                        <h3>Perfume(Don't stink next time)</h3>
+                        <p class="price">₹499</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+
+        <!-- POPULAR GIFTS -->
+        <section id="gifts" class="gifts-section">
+            <h2 class="section-title">Popular Gifts</h2>
+
+            <div class="product-grid">
+                <a href="#" class="product-link">
+                    <div class="product-card">
+                        <div class="img-box"><img src="giftA.webp"></div>
+                        <h3>Bouquet(I gotchu bro)</h3>
+                        <p class="price">₹1199</p>
+                    </div>
+                </a>
+
+                <a href="#" class="product-link">
+                    <div class="product-card">
+                        <div class="img-box"><img src="GiftB.webp"></div>
+                        <h3>Iphone 17 (if she expensive)</h3>
+                        <p class="price">₹1599</p>
+                    </div>
+                </a>
+
+                <a href="#" class="product-link">
+                    <div class="product-card">
+                        <div class="img-box"><img src="giftC.webp"></div>
+                        <h3>Gaming Computer(Alternate Love)</h3>
+                        <p class="price">₹699</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+
+        <footer class="footer">
+            <div class="footer-top">
+
+                <div class="footer-col">
+                    <h3>ShopX</h3>
+                    <p>Your premium online shopping destination for fashion, lifestyle, and more.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Customer Care</h4>
+                    <ul>
+                        <li><a href="help.html">Help Center</a></li>
+                        <li><a href="returns.html">Returns & Refunds</a></li>
+                        <li><a href="track.html">Track Your Order</a></li>
+                        <li><a href="shipping.html">Shipping Information</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="stores.html">Store Locator</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+                        <li><a href="https://facebook.com" target="_blank">Facebook</a></li>
+                        <li><a href="https://twitter.com" target="_blank">Twitter</a></li>
+                        <li><a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                © 2025 ShopX • All Rights Reserved.
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- SCRIPT -->
+    <script src="script.js"></script>
+</body>
+
+</html>
